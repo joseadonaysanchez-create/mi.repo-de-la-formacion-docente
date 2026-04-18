@@ -10,3 +10,7 @@ Soy docente de informatica desde hace 15 años en el Inst. Nacional de Chinameca
 -Jugar basquebol
 -Leer un libro
 
+## Un poco sobre mis viajes que realizo
+-Metrocentro.
+-El mercado.
+-Ir a Trabajar
