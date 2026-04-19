@@ -14,3 +14,8 @@ Soy docente de informatica desde hace 15 años en el Inst. Nacional de Chinameca
 -Metrocentro.
 -El mercado.
 -Ir a Trabajar.
+
+# Tareas que he realizado en la formacion.
+-Tarea sobre IA
+-Tarea sobre n8n
+-Tarea sobre git
